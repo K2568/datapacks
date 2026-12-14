@@ -1,4 +1,4 @@
 # Datapacks/Create
 
-[CCCE](CCCE/README.MD)<br>
+[CCCE](CCCE/README.md)<br>
 [Loconautics](Loconautics/README.md)
