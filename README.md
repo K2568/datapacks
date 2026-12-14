@@ -1,3 +1,3 @@
 # Datapacks
 
-[Create](Create/README.MD)
+[Create](Create/README.md)
